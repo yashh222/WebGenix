@@ -1,4 +1,4 @@
-import { askGemini } from './gemini.service.js';
+import { askGroq } from './groq.service.js';
 import { getProjectById } from './project.service.js';
 import { buildGenerationPrompt } from '../constants/prompts.js';
 import { parseGenerationResponse } from '../utils/code.utils.js';
@@ -12,7 +12,7 @@ export const generateCode = async (projectId, userId, userPrompt) => {
     userPrompt
   );
 
-  const aiResponse = await askGemini(fullPrompt);
+  const aiResponse = await askGroq(fullPrompt);
 
   const { description, code } = parseGenerationResponse(aiResponse);
 

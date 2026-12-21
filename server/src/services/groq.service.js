@@ -1,11 +1,11 @@
-import { generateContent } from '../config/gemini.config.js';
+import { generateContent } from '../config/groq.config.js';
 
-export const askGemini = async (prompt) => {
+export const askGroq = async (prompt) => {
   try {
     const response = await generateContent(prompt);
 
     if (!response) {
-      throw new Error('Gemini returned an empty response');
+      throw new Error('Groq returned an empty response');
     }
 
     return response;
