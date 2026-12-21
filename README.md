@@ -179,8 +179,11 @@ docker compose down
 ## 7. Screenshots
 
 <img width="1857" height="907" alt="Screenshot 2026-12-21 170333" src="https://github.com/user-attachments/assets/ccc4f084-e4df-465d-ae46-e4962de64e76" />
+
 <img width="1882" height="895" alt="Screenshot 2026-12-21 170424" src="https://github.com/user-attachments/assets/bed2b479-7c51-486b-b103-7bd89640c959" />
 <img width="1893" height="897" alt="Screenshot 2026-12-21 170459" src="https://github.com/user-attachments/assets/47e2f03f-0723-4216-a5e5-fe3b7f3ba823" />
+
+<img width="1792" height="685" alt="image" src="https://github.com/user-attachments/assets/da181ae8-3746-4c76-aaeb-8191a0de6225" />
 
 
 ## 8. AI development experience — Code0
