@@ -176,11 +176,12 @@ To stop the containers without deleting database data, run:
 docker compose down
 ```
 
-## 7. Screenshots or short demonstration
+## 7. Screenshots
 
-> **Placeholder — add screenshots or a short demo later.**
->
-> Suggested screenshots: landing page, login/signup, project dashboard, and builder showing the prompt chat and generated preview.
+<img width="1857" height="907" alt="Screenshot 2026-12-21 170333" src="https://github.com/user-attachments/assets/ccc4f084-e4df-465d-ae46-e4962de64e76" />
+<img width="1882" height="895" alt="Screenshot 2026-12-21 170424" src="https://github.com/user-attachments/assets/bed2b479-7c51-486b-b103-7bd89640c959" />
+<img width="1893" height="897" alt="Screenshot 2026-12-21 170459" src="https://github.com/user-attachments/assets/47e2f03f-0723-4216-a5e5-fe3b7f3ba823" />
+
 
 ## 8. AI development experience — Code0
 
