@@ -2,8 +2,8 @@ import axios from 'axios';
 import Cookies from 'js-cookie';
 
 const getBaseUrl = () => {
-  const envUrl = import.meta.env.VITE_API_URL;
-  if (!envUrl) return 'http://localhost:5000/api';
+  const envUrl = (import.meta.env.VITE_API_URL || '').replace(/\/$/, '');
+  if (!envUrl) return '/api';
   return envUrl.endsWith('/api') ? envUrl : `${envUrl}/api`;
 };
 
